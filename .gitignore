@@ -1,0 +1,15 @@
+# Node and Build
+node_modules/
+target/
+.env
+
+# IntelliJ/Eclipse
+.idea/
+.classpath
+.project
+.settings/
+
+# Databases
+data/
+*.mv.db
+*.trace.db
